@@ -1,0 +1,6 @@
+{
+  "name": "Scholara",
+  "description": "AI-powered study studio for subject Q&A, concise short notes, interactive MCQ exams, deep topic explanations, and rapid revision flashcards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
